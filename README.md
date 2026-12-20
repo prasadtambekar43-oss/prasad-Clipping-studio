@@ -1,5 +1,6 @@
-# prasad-Clipping-studio
 # Prasad Clipping Studio
+
+-LINK: https://prasad-clipping-studio-11oc4i.freebuff.site/studio
 
 ### Long videos in. Shorts that hit.
 
@@ -19,8 +20,6 @@ Add your actual technologies here.
 <img width="1723" height="906" alt="Screenshot 2026-12-20 130515" src="https://github.com/user-attachments/assets/bc529ed0-8d45-4f49-9029-04d6a7149117" />
 
 <img width="1867" height="897" alt="Screenshot 2026-12-20 130536" src="https://github.com/user-attachments/assets/2f9da925-bf69-469c-96ce-856c21e8ea8e" />
-
-
 
 
 ## Live Demo
