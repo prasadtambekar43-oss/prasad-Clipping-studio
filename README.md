@@ -1,6 +1,7 @@
 # Prasad Clipping Studio
+OPEN SOURCE FREE CLIPPING
 
--LINK: https://prasad-clipping-studio-11oc4i.freebuff.site/studio
+##DIRECT LINK: https://prasad-clipping-studio-11oc4i.freebuff.site/studio
 
 ### Long videos in. Shorts that hit.
 
