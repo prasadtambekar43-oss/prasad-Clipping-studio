@@ -37,7 +37,7 @@ Needs a current Node.js LTS version.
 ```bash
 npm ci
 npm run dev
-```
+``
 Open http://127.0.0.1:8787. Sign-in needs internet access to freebuff.com and the client settings in `wrangler.jsonc`.
 
 ## Limitations
