@@ -4,7 +4,7 @@ Long videos in. Shorts that hit.
 
 A free video clipping studio website built by Prasad.
 
-# FREE Cliping NO Ads, NO Need Subscribescion.
+# FREE Cliping NO Ads, NO Need Subscribescion, Just login and uplod video or video link.
 
 ## Live Demo
 https://prasad-clipping-studio-11oc4i.freebuff.site/studio
