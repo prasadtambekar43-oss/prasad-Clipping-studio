@@ -1,8 +1,10 @@
-# Prasad Clipping Studio
+# Prasad Free Clipping Studio
 
 Long videos in. Shorts that hit.
 
 A free video clipping studio website built by Prasad.
+
+# FREE Cliping NO Ads, NO Need Subscribescion.
 
 ## Live Demo
 https://prasad-clipping-studio-11oc4i.freebuff.site/studio
